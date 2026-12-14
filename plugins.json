@@ -916,5 +916,27 @@
       "kid": "2eb03b18afeb32d2",
       "value": "8bJzgk+2cUNBFX8sObGdyaCWuTHAWhR4T84hR6ge1abpYbaGw+1yKHUKwBVHF5Q++1hGfwMM7vu9YGE0snq6CA=="
     }
+  },
+  "vgc-featured-images": {
+    "name": "VGC Featured Images",
+    "version": "1.0.0",
+    "download_url": "https://github.com/vgc-ltd-wp/vgc-plugin-updates/releases/download/vgc-featured-images-1.0.0/vgc-featured-images-1.0.0.zip",
+    "sha256": "ec74bdcba53fbcc53bcc432c7d7bc7d2ed0e823724d21aea53a5095b81cdc158",
+    "requires": "6.7",
+    "requires_php": "7.4",
+    "tested": "7.1",
+    "last_updated": "2026-12-14",
+    "homepage": "https://tools.vgc-ltd.com",
+    "author": "VGC",
+    "sections": {
+      "description": "Up to four more featured images (Featured image 2\u20135) for any post type. Each gets its own box in the block editor, next to the featured image, and a block binding, so an Image block in a template or a Query Loop shows \"Featured image 2\" of each post. Works with WPML: the images are copied to translations and the translated image and alt text are shown.",
+      "changelog": "<h4>1.0.0</h4><ul><li>First version: Featured image 2\u20135 per post type, editor boxes, the block bindings source vgc/featured-image (Query Loops included), WPML copy and translated images, AI Nexus guide section.</li></ul>"
+    },
+    "sig": {
+      "v": 1,
+      "alg": "ed25519",
+      "kid": "2eb03b18afeb32d2",
+      "value": "8bDe9ZsRl9+7IBxgGZ/uqU3N955thOl7vs7GsvZZWJDvmU6g1RFwH171TQ1R2sTohNy9P4luV6NyoDKzQ7G4Cg=="
+    }
   }
 }
