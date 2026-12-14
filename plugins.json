@@ -894,5 +894,27 @@
       "kid": "2eb03b18afeb32d2",
       "value": "PKAcCCQD0HN0Fz3n+7BRIVdkn7w1tsCM+xGqdJCnVMzi6OzDIxPJyJUklr7idjd/q9NDjydDb/cCPLBZC+rRAQ=="
     }
+  },
+  "vgc-stock-sync": {
+    "name": "VGC Stock Sync",
+    "version": "0.1.0",
+    "download_url": "https://github.com/vgc-ltd-wp/vgc-plugin-updates/releases/download/vgc-stock-sync-0.1.0/vgc-stock-sync-0.1.0.zip",
+    "sha256": "2c36e65e6a5997f6762a0ba6ae78739b1d272768e31d8602574fa0c8af4ec1b2",
+    "requires": "6.5",
+    "requires_php": "7.4",
+    "tested": "7.1",
+    "last_updated": "2026-12-14",
+    "homepage": "https://tools.vgc-ltd.com",
+    "author": "VGC",
+    "sections": {
+      "description": "Connects WooCommerce to an external stock management program through a small, documented API. The program sends how many of each SKU the shop may sell, and the shop sets its stock to exactly that. Every change is logged, and a Health page shows what does not match. Sending orders to the program comes in the next version.",
+      "changelog": "<h4>0.1.0</h4><ul><li>First version: API keys, <code>GET /ping</code>, <code>GET /products</code>, <code>POST /stock</code> (absolute quantities by SKU, set exactly as sent), the activity log, the Health tab and the settings.</li></ul>"
+    },
+    "sig": {
+      "v": 1,
+      "alg": "ed25519",
+      "kid": "2eb03b18afeb32d2",
+      "value": "8bJzgk+2cUNBFX8sObGdyaCWuTHAWhR4T84hR6ge1abpYbaGw+1yKHUKwBVHF5Q++1hGfwMM7vu9YGE0snq6CA=="
+    }
   }
 }
