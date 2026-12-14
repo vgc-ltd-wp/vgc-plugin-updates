@@ -221,5 +221,18 @@
     "page": "admin.php?page=vgc-email-guard",
     "docs_url": "",
     "licence": null
+  },
+  "vgc-stock-sync": {
+    "name": "VGC Stock Sync",
+    "description": "Connects the shop to a stock management program through an API.",
+    "details": "Your stock management program sends how many of each SKU the shop may sell, and the shop sets its stock to exactly that. API keys with permissions, a log of every change, and a Health page that shows what does not match. Sending orders to the program comes in the next version.",
+    "where": "Its screens are VGC Toolbox → Stock Sync: Connection, Activity, Health and Settings.",
+    "category": "shop",
+    "icon": "box",
+    "order": 111,
+    "requires_plugins": ["woocommerce"],
+    "page": "admin.php?page=vgc-stock-sync",
+    "docs_url": "",
+    "licence": null
   }
 }
