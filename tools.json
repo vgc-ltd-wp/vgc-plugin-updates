@@ -234,5 +234,18 @@
     "page": "admin.php?page=vgc-stock-sync",
     "docs_url": "",
     "licence": null
+  },
+  "vgc-featured-images": {
+    "name": "Featured Images",
+    "description": "Extra featured images (2 to 5) for any post type.",
+    "details": "Turns on up to four more featured images per post type, such as a back view or a detail shot. They are picked in the editor right under the normal featured image, and a block theme shows them with an Image block connected to vgc/featured-image, in templates and Query Loops. WPML copies them to translations; AI Nexus sets them through post meta. Needs WordPress 6.7 or newer.",
+    "where": "Its screen is VGC Toolbox → Featured Images; the image boxes are in the block editor's sidebar, under the featured image.",
+    "category": "content",
+    "icon": "image",
+    "order": 65,
+    "requires_plugins": [],
+    "page": "admin.php?page=vgc-featured-images",
+    "docs_url": "",
+    "licence": null
   }
 }
