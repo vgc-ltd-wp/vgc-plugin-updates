@@ -260,5 +260,18 @@
     "page": "admin.php?page=vgc-untrusted-customers",
     "docs_url": "",
     "licence": null
+  },
+  "vgc-order-feedback": {
+    "name": "Order Feedback",
+    "description": "Asks customers to rate their order from the Completed order email.",
+    "details": "The Completed order email gets a button that opens a simple page with every product of the order, each with five stars and an optional short comment. Customers send it once, without a login. The reviews appear on the products only after you approve them.",
+    "where": "Waiting reviews and the settings are in VGC Toolbox → Order Feedback. The button is in the Completed order email.",
+    "category": "shop",
+    "icon": "send",
+    "order": 113,
+    "requires_plugins": ["woocommerce"],
+    "page": "admin.php?page=vgc-order-feedback",
+    "docs_url": "",
+    "licence": null
   }
 }
