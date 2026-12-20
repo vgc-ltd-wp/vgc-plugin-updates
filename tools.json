@@ -247,5 +247,18 @@
     "page": "admin.php?page=vgc-featured-images",
     "docs_url": "",
     "licence": null
+  },
+  "vgc-untrusted-customers": {
+    "name": "Untrusted Customers",
+    "description": "No cash on delivery for customers you marked as untrusted.",
+    "details": "Mark a customer who does not collect their orders, and cash on delivery is no longer offered to them: they pay in advance. Customers are recognised by account, email or phone number, so it works for guests too. They are never told.",
+    "where": "The list is VGC Toolbox → Untrusted customers. Mark a customer there, on one of their orders or on their user profile.",
+    "category": "shop",
+    "icon": "shield",
+    "order": 112,
+    "requires_plugins": ["woocommerce"],
+    "page": "admin.php?page=vgc-untrusted-customers",
+    "docs_url": "",
+    "licence": null
   }
 }
