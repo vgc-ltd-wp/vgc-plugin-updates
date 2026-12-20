@@ -938,5 +938,27 @@
       "kid": "2eb03b18afeb32d2",
       "value": "8bDe9ZsRl9+7IBxgGZ/uqU3N955thOl7vs7GsvZZWJDvmU6g1RFwH171TQ1R2sTohNy9P4luV6NyoDKzQ7G4Cg=="
     }
+  },
+  "vgc-untrusted-customers": {
+    "name": "VGC Untrusted Customers",
+    "version": "1.0.0",
+    "download_url": "https://github.com/vgc-ltd-wp/vgc-plugin-updates/releases/download/vgc-untrusted-customers-1.0.0/vgc-untrusted-customers-1.0.0.zip",
+    "sha256": "7093826d90df9fb1ab20bd5960a893d5b245dedefbf6485cb913b97f65de1791",
+    "requires": "6.5",
+    "requires_php": "7.4",
+    "tested": "7.2",
+    "last_updated": "2026-12-20",
+    "homepage": "https://tools.vgc-ltd.com",
+    "author": "VGC",
+    "sections": {
+      "description": "Shop staff mark a WooCommerce customer as untrusted, and cash on delivery is no longer offered to that customer: they pay in advance or not at all. Customers are recognised by account, email or phone number, so it works for guests too. The customer is never told: no message, no email, no note. Staff see a badge on the orders and a private list with who marked whom, when and why.",
+      "changelog": "<h4>1.0.0</h4><ul><li>First version: mark customers as untrusted from an order, a profile or the list; cash on delivery is not offered to them in the classic checkout, the block checkout and on the pay for order page; recognised by account, email or phone number; badge in the orders list; VGC Toolbox tool.</li></ul>"
+    },
+    "sig": {
+      "v": 1,
+      "alg": "ed25519",
+      "kid": "2eb03b18afeb32d2",
+      "value": "/6sK0ol2MgAnAPn/rkih+Hm7WC2gUelNSwUN4jRoIcYbyp6HJ6Op3INANMwfzc4diV7VXt/zHCJEyj83JcvwDw=="
+    }
   }
 }
