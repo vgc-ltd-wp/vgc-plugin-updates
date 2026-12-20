@@ -960,5 +960,27 @@
       "kid": "2eb03b18afeb32d2",
       "value": "/6sK0ol2MgAnAPn/rkih+Hm7WC2gUelNSwUN4jRoIcYbyp6HJ6Op3INANMwfzc4diV7VXt/zHCJEyj83JcvwDw=="
     }
+  },
+  "vgc-order-feedback": {
+    "name": "VGC Order Feedback",
+    "version": "1.0.0",
+    "download_url": "https://github.com/vgc-ltd-wp/vgc-plugin-updates/releases/download/vgc-order-feedback-1.0.0/vgc-order-feedback-1.0.0.zip",
+    "sha256": "0b878811e68a57a6730e0724cb7bf7d058af5cfc3b6513e3b311acd293eeeb82",
+    "requires": "6.5",
+    "requires_php": "7.4",
+    "tested": "7.2",
+    "last_updated": "2026-12-20",
+    "homepage": "https://tools.vgc-ltd.com",
+    "author": "VGC",
+    "sections": {
+      "description": "Asks customers to rate what they bought. The Completed order email gets a button that opens a simple page with every product of the order, each with five stars and an optional short comment. Reviews can be sent once and appear on the products only after you approve them.",
+      "changelog": "<h4>1.0.0</h4><ul><li>First version: a button in the Completed order email, a page with stars and a comment for each product of the order, sent once; waiting reviews with approve, reject and undo; settings for the texts, the button's colour, workshops and the email to the shop; VGC Toolbox tool.</li></ul>"
+    },
+    "sig": {
+      "v": 1,
+      "alg": "ed25519",
+      "kid": "2eb03b18afeb32d2",
+      "value": "yHBiHldYcKSDxehsncqe0FO6LKsdfErvrwdtigHuKkRwv3dfn8K+foHwSlNzQzi6Kn9noo3l/uNKB4rLteCFAg=="
+    }
   }
 }
